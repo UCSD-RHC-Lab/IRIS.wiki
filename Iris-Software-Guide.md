@@ -4,7 +4,7 @@
 
 To run *Iris's* interface, download the ROS package in this repo into a [ROS workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace).
 
-Make sure the robot's laptop and control tablet are on the same WiFi network (see [hardware guide](TODO_HARDWARE_GUIDE_HERE)).
+Make sure the robot's laptop and control tablet are on the same WiFi network (see [hardware guide](https://github.com/UCSD-RHC-Lab/IRIS/wiki/Iris-Hardware-Guide)).
 
 ## 2. Running the robot's teleoperation and interface programs (manual)
 
