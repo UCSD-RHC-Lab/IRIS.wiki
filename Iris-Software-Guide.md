@@ -61,7 +61,9 @@ To access the interface, open Firefox on the control tablet.
 
 Go to https://0.0.0.0:5002/ 
 
-You should see the interface in the window and be able to control the robot.
+You may see a warning that the connection is not private. If you click past the warning, you should see the interface in the window and be able to control the robot.
+
+If you would like to change the code so you do not see the warning, you can switch from https to http by removing the `ssl_context` argument in the `app.py` file. You can also read more about SSl certificates with Flask [here](https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https).
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/11902748/146138270-46eb01c7-70c9-4625-8c53-e3f0469f64d2.png" />
