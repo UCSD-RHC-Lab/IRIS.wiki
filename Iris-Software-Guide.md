@@ -14,7 +14,7 @@ Turn on the robot, and on the robot's laptop, run the following commands:
 roscore
 roslaunch turtlebot_bringup minimal.launch
 roslaunch autobot_main main.launch
-rosrun web_teleop app.py
+rosrun teleop app.py
 ```
 
 This will start the teleoperation and interface programs.
