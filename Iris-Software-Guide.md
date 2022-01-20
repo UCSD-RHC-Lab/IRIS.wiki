@@ -21,7 +21,7 @@ This will start the teleoperation and interface programs.
 
 ## 3. Running the robot's teleoperation and interface programs (automatic)
 
-If you would like the robot to automatically start up whenever someone logs into the laptop, you can make a [launch file](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) with the above commands in the web_teleop package in the *Iris* workspace. A launch file is an easy way to run multiple ROS nodes.
+If you would like the robot to automatically start up whenever someone logs into the laptop, you can make a [launch file](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) with the above commands in the teleop package in the *Iris* workspace. A launch file is an easy way to run multiple ROS nodes.
 
 At the end of the `.bashrc` file in the home directory, add the following code to source the ROS workspace where the Iris package is and launch the launch file:
 
