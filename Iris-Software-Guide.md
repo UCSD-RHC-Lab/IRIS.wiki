@@ -27,7 +27,7 @@ At the end of the `.bashrc` file in the home directory, add the following code t
 
 ```
 source <path_to_ROS_workspace>/Iris_workspace/devel/setup.bash
-roslaunch web_teleop <launch_file_name>
+roslaunch teleop <launch_file_name>
 ```
 <p align="center">
  <img src="https://user-images.githubusercontent.com/11902748/146137291-4734af5c-e940-49a2-a0aa-900d37081366.JPG" />
