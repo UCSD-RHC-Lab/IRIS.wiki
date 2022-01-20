@@ -46,7 +46,7 @@ This table shows each of the components, their motivation, and the specific hard
 | Laminated instruction cards | Optional | ~$5-10 | Provide instructions for robot use and cleaning| Laminated printed paper cards |
 | Plastic resin box | Optional | ~$4/box | Secure and protect the laptop | Whitmore plastic document boxes ([link](https://www.amazon.com/gp/product/B004S6QSB2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)) |
 | Laminate | Optional | ~$0.19/sheet | Make the Turtlebot platforms easier to clean by covering holes | Amazon Basics plastic laminating sheets ([link](https://www.amazon.com/gp/product/B01LZUEX07/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1)) |
-| Costume | Optional | ~$37 | Convey robot's purpose to interactants and bystanders | Printed vinyl banner ([link](48HourPrint.com)) |
+| Costume | Optional | ~$37 | Convey robot's purpose to interactants and bystanders | Printed vinyl banner ([link](https://www.48hourprint.com/)) |
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/11902748/146093309-7ceb6120-1670-44e1-a5e6-541f8546ac18.jpg" />
